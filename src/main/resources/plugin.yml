@@ -1,4 +1,4 @@
-name: qEnchants
+name: oEnchants
 version: ${project.version}
-main: com.hcrival.enchants.Enchants
-depend: [qLib]
+main: com.hyzeria.enchants.Enchants
+depend: [Nucleus]

@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Enchants.iml" filepath="$PROJECT_DIR$/Enchants.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/oEnchants.iml" filepath="$PROJECT_DIR$/.idea/oEnchants.iml" />
     </modules>
   </component>
 </project>

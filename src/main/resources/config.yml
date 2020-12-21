@@ -32,7 +32,7 @@ GKitz:
       Name: '&d&lNitro&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -43,7 +43,7 @@ GKitz:
         - '&7&oLefit click to use.'
     Cooldown: '2d'
     Auto-Equip: true #If armor is auto equipped onto the player if the slots are available.
-    Items:
+    Items: # It parses all this ass cheeks
       - 'Item:276, Amount:1, Name:&C&l&k!!&d&l Nitro Sword &C&l&k!!, Enchantments:Sharpness;1,Looting;5,Unbreaking;6'
       - 'Item:310, Amount:1, Name:&C&l&k!!&d&l Nitro Helmet &C&l&k!!, Enchantments:Protection;1,Unbreaking;4, CustomEnchantments:Nutrition'
       - 'Item:311, Amount:1, Name:&C&l&k!!&d&l Nitro Chestplate &C&l&k!!e, Enchantments:Protection;1,Unbreaking;4'
@@ -61,7 +61,7 @@ GKitz:
       Name: '&a&lKing&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -122,7 +122,7 @@ GKitz:
       Name: '&4&nAnarchist&r&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -176,15 +176,15 @@ GKitz:
       - 'Item:373;16421, Amount:1'
     Commands: #Is used if you wish to use commands to give other things to players.
       - 'mcrate give %player% December 1'
-  Rival+:
+  MVP:
     Display:
       Slot: 39
       Item: '35'
       Glowing: true
-      Name: '&4Rival&f+&f Kit'
+      Name: '&bMVP &f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -196,11 +196,11 @@ GKitz:
     Auto-Equip: true #If armor is auto equipped onto the player if the slots are available.
     Cooldown: '24h'
     Items:
-      - 'Item:276, Amount:1, Name:&4Rival&f+&f Sword, Enchantments:Sharpness:;1,Looting;3,Unbreaking;6,Smite;5'
-      - 'Item:310, Amount:1, Name:&4Rival&f+&f Helmet, Enchantments:Protection;1,Unbreaking;4, CustomEnchantments:Nutrition'
-      - 'Item:311, Amount:1, Name:&4Rival&f+&f Chestplate, Enchantments:Protection;1,Unbreaking;4'
-      - 'Item:312, Amount:1, Name:&4Rival&f+&f Leggings, Enchantments:Protection;1,Unbreaking;4'
-      - 'Item:313, Amount:1, Name:&4Rival&f+&f Boots, Enchantments:Feather_Falling;3,Protection;1,Unbreaking;4, CustomEnchantments:Speed'
+      - 'Item:276, Amount:1, Name:&bMVP &f Sword, Enchantments:Sharpness:;1,Looting;3,Unbreaking;6,Smite;5'
+      - 'Item:310, Amount:1, Name:&bMVP &f Helmet, Enchantments:Protection;1,Unbreaking;4, CustomEnchantments:Nutrition'
+      - 'Item:311, Amount:1, Name:&bMVP &f Chestplate, Enchantments:Protection;1,Unbreaking;4'
+      - 'Item:312, Amount:1, Name:&bMVP &f Leggings, Enchantments:Protection;1,Unbreaking;4'
+      - 'Item:313, Amount:1, Name:&bMVP &f Boots, Enchantments:Feather_Falling;3,Protection;1,Unbreaking;4, CustomEnchantments:Speed'
       - 'Item:368, Amount:16'
       - 'Item:393, Amount:64'
       - 'Item:373;16421, Amount:1'
@@ -244,7 +244,7 @@ GKitz:
       Name: '&6&nMythic&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -304,7 +304,7 @@ GKitz:
       Name: '&2&lSPRING&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -364,7 +364,7 @@ GKitz:
       Name: '&e&l&n2020&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -424,7 +424,7 @@ GKitz:
       Name: '&fBuilder&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -479,7 +479,7 @@ GKitz:
       Name: '&bDiamond&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -539,7 +539,7 @@ GKitz:
       Name: '&eBard&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -599,7 +599,7 @@ GKitz:
       Name: '&fMiner&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -631,7 +631,7 @@ GKitz:
       Name: '&fRogue&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -691,7 +691,7 @@ GKitz:
       Name: '&dArcher&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -751,7 +751,7 @@ GKitz:
       Name: '&6&LLegendary &fRogue&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -811,7 +811,7 @@ GKitz:
       Name: '&6&LLegendary &fMiner&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -843,7 +843,7 @@ GKitz:
       Name: '&6&LLegendary &dArcher&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -903,7 +903,7 @@ GKitz:
       Name: '&6&LLegendary &bDiamond&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
@@ -963,7 +963,7 @@ GKitz:
       Name: '&6&LLegendary &eBard&f Kit'
       Lore:
         - ''
-        - '&7Purchase at &f&nstore.hcrival.com'
+        - '&7Purchase at &f&nbuy.hyzeria.com'
         - ''
         - '&f&nKit Information'
         - ''
